@@ -1,0 +1,10 @@
+{
+  "name": "Clinical Notes Recall",
+  "short_name": "Notes Recall",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#0f1b2d",
+  "description": "Active recall practice for foot-health clinical abbreviations and note writing.",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

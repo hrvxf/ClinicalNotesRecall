@@ -1,0 +1,56 @@
+/* VOICE: clinical, calm, quick — a pocket trainer used between visits
+   IDEA: the laminated abbreviations sheet on the clinic wall, turned into a drill
+   PICTURE: the active recall card itself, large, at the top of each screen
+   COLOUR and TYPE: white treatment-room ground, deep ink, one coral accent; Montserrat titles, Inter body
+   LAYOUT: single phone column, bottom nav, cards stack */
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f9,#0f141b);--card:light-dark(#fff,#18202a);--ink:light-dark(#0f1b2d,#eef2f7);--muted:light-dark(#5c6676,#9aa6b6);--line:light-dark(#e2e6ec,#2a3442);--acc:#e8553d;--acc2:light-dark(#fde9e5,#3a201b);--ok:light-dark(#137a4b,#5fd39a);--okbg:light-dark(#e5f5ec,#16301f);--bad:light-dark(#b3261e,#ff8a80);--badbg:light-dark(#fbe7e5,#3a1d1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;padding-top:env(safe-area-inset-top);background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}
+.shell{max-width:720px;margin:auto;padding:0 16px 110px}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0 8px}
+.mark{width:36px;height:36px;border-radius:10px;background:var(--acc);color:#fff;display:grid;place-items:center;font:800 15px Montserrat,sans-serif}
+.top b{font:700 17px Montserrat,sans-serif}
+h1{font:700 clamp(28px,7vw,40px)/1.08 Montserrat,sans-serif;letter-spacing:-.02em;margin:10px 0 8px;text-wrap:balance}
+h2{font:700 20px/1.2 Montserrat,sans-serif;margin:28px 0 12px}
+.muted{color:var(--muted)}.small{font-size:14px}
+.hero{background:var(--ink);color:var(--bg);border-radius:22px;padding:24px;margin-top:8px}
+.hero h1{color:var(--bg)}.hero p{opacity:.8;margin:0 0 18px}
+.btn{min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:12px 18px;font-weight:600;cursor:pointer}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,.tile:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row .btn{flex:1 1 120px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.stat strong{display:block;font:700 24px Montserrat,sans-serif}.stat span{font-size:13px;color:var(--muted)}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;cursor:pointer;display:flex;flex-direction:column;gap:4px}
+.tile strong{font:700 16px Montserrat,sans-serif}.tile span{font-size:14px;color:var(--muted)}
+.tile i{font-style:normal;color:var(--acc);font:800 13px Montserrat,sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;margin-top:10px}
+.q{font:700 clamp(26px,7vw,38px)/1.15 Montserrat,sans-serif;margin:6px 0 10px;overflow-wrap:anywhere}
+.abbr{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:10px;padding:2px 10px;font:800 1em Montserrat,sans-serif}
+.lbl{font-size:13px;font-weight:600;color:var(--muted)}
+.prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 2px}.prog i{display:block;height:100%;background:var(--acc)}
+input[type=text],input[type=search],textarea{width:100%;font-size:17px;padding:13px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg)}
+textarea{min-height:110px;resize:vertical}
+.keys{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}.keys button{min-width:44px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:700;cursor:pointer}
+.res{border-radius:14px;padding:12px 14px;margin:12px 0}.res.ok{background:var(--okbg);color:var(--ok)}.res.bad{background:var(--badbg);color:var(--bad)}
+.ans{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}.grade .btn{padding:10px 4px;font-size:14px}
+.hits{list-style:none;padding:0;margin:8px 0}.hits li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hits b{white-space:nowrap}.y{color:var(--ok)}.n{color:var(--bad)}
+.model{font:600 17px/1.5 ui-monospace,Menlo,monospace;background:var(--bg);border-radius:12px;padding:12px;overflow-wrap:anywhere}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:10px 0}.filters button{flex:none;min-height:38px;border-radius:20px;border:1px solid var(--line);background:var(--card);padding:6px 14px;font-size:14px;cursor:pointer}
+.filters .on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.item{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:8px;cursor:pointer}
+.item strong{font-weight:600}.item small{grid-column:1/-1;color:var(--muted);font-size:14px}.item em{font-style:normal;font-size:13px;color:var(--muted);white-space:nowrap}
+.bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc)}
+.prow{margin-bottom:14px}.prow header{display:flex;justify-content:space-between;font-size:15px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 6px calc(10px + env(safe-area-inset-bottom))}
+nav button{flex:1;max-width:170px;border:0;background:none;padding:8px 4px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;min-height:48px}
+nav button.on{color:var(--acc)}
+.note-src{font-size:13px;color:var(--muted);margin-top:24px}
+@media(max-width:420px){.modes{grid-template-columns:minmax(0,1fr)}.grade{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.card{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(8px)}}}

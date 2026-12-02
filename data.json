@@ -1,0 +1,765 @@
+{
+  "terms": [
+    {
+      "id": "anterior",
+      "category": "Anatomy",
+      "term": "Anterior",
+      "abbreviations": [
+        "Ant"
+      ],
+      "description": "To the front of"
+    },
+    {
+      "id": "posterior",
+      "category": "Anatomy",
+      "term": "Posterior",
+      "abbreviations": [
+        "Post"
+      ],
+      "description": "To the rear of"
+    },
+    {
+      "id": "superior",
+      "category": "Anatomy",
+      "term": "Superior",
+      "abbreviations": [
+        "Sup"
+      ],
+      "description": "Above"
+    },
+    {
+      "id": "inferior",
+      "category": "Anatomy",
+      "term": "Inferior",
+      "abbreviations": [
+        "Inf"
+      ],
+      "description": "Below"
+    },
+    {
+      "id": "medial",
+      "category": "Anatomy",
+      "term": "Medial",
+      "abbreviations": [
+        "Med"
+      ],
+      "description": "Towards the midline of the body"
+    },
+    {
+      "id": "lateral",
+      "category": "Anatomy",
+      "term": "Lateral",
+      "abbreviations": [
+        "Lat"
+      ],
+      "description": "Away from the midline of the body"
+    },
+    {
+      "id": "distal",
+      "category": "Anatomy",
+      "term": "Distal",
+      "abbreviations": [
+        "Dist."
+      ],
+      "description": "The peripheries – away from the central point of the body"
+    },
+    {
+      "id": "proximal",
+      "category": "Anatomy",
+      "term": "Proximal",
+      "abbreviations": [
+        "Prox."
+      ],
+      "description": "Towards the central point of the body"
+    },
+    {
+      "id": "plantar",
+      "category": "Anatomy",
+      "term": "Plantar",
+      "abbreviations": [
+        "Pl."
+      ],
+      "description": "The bottom of the foot"
+    },
+    {
+      "id": "dorsum-or-dorsal",
+      "category": "Anatomy",
+      "term": "Dorsum or Dorsal",
+      "abbreviations": [
+        "Dor."
+      ],
+      "description": "The top of the foot"
+    },
+    {
+      "id": "right-foot",
+      "category": "Anatomy",
+      "term": "Right foot",
+      "abbreviations": [
+        "R/",
+        "R"
+      ],
+      "description": ""
+    },
+    {
+      "id": "left-foot",
+      "category": "Anatomy",
+      "term": "Left foot",
+      "abbreviations": [
+        "L/",
+        "L"
+      ],
+      "description": ""
+    },
+    {
+      "id": "both-feet",
+      "category": "Anatomy",
+      "term": "Both feet",
+      "abbreviations": [
+        "B/F"
+      ],
+      "description": ""
+    },
+    {
+      "id": "feet",
+      "category": "Anatomy",
+      "term": "Feet",
+      "abbreviations": [
+        "F/"
+      ],
+      "description": ""
+    },
+    {
+      "id": "metatarsal-head",
+      "category": "Anatomy",
+      "term": "Metatarsal head",
+      "abbreviations": [
+        "Met head"
+      ],
+      "description": "At the metatarsophalangeal joints"
+    },
+    {
+      "id": "metatarsophalangeal-joint",
+      "category": "Anatomy",
+      "term": "Metatarsophalangeal joint",
+      "abbreviations": [
+        "MPJ",
+        "MTPJ"
+      ],
+      "description": "The joint between the metatarsals and the phalanges"
+    },
+    {
+      "id": "interphalangeal-joint",
+      "category": "Anatomy",
+      "term": "Interphalangeal joint",
+      "abbreviations": [
+        "IPJ"
+      ],
+      "description": "The joint between the individual phalanges"
+    },
+    {
+      "id": "distal-interphalangeal-joint",
+      "category": "Anatomy",
+      "term": "Distal interphalangeal joint",
+      "abbreviations": [
+        "DIPJ"
+      ],
+      "description": "Distal joint of a lesser digit"
+    },
+    {
+      "id": "proximal-interphalangeal-joint",
+      "category": "Anatomy",
+      "term": "Proximal interphalangeal joint",
+      "abbreviations": [
+        "PIPJ"
+      ],
+      "description": "Proximal joint of a lesser digit"
+    },
+    {
+      "id": "interdigital",
+      "category": "Anatomy",
+      "term": "Interdigital",
+      "abbreviations": [
+        "ID"
+      ],
+      "description": "Between the toes"
+    },
+    {
+      "id": "apex-apices",
+      "category": "Anatomy",
+      "term": "Apex / Apices",
+      "abbreviations": [
+        "Â"
+      ],
+      "description": "The tip of the toe"
+    },
+    {
+      "id": "plantar-metatarsal-area",
+      "category": "Anatomy",
+      "term": "Plantar metatarsal area",
+      "abbreviations": [
+        "PMA"
+      ],
+      "description": ""
+    },
+    {
+      "id": "medial-longitudinal-arch",
+      "category": "Anatomy",
+      "term": "Medial longitudinal arch",
+      "abbreviations": [
+        "MLA"
+      ],
+      "description": ""
+    },
+    {
+      "id": "plantar-calcaneal-area",
+      "category": "Anatomy",
+      "term": "Plantar calcaneal area",
+      "abbreviations": [
+        "PCA"
+      ],
+      "description": ""
+    },
+    {
+      "id": "onychocryptosis",
+      "category": "Nails",
+      "term": "Onychocryptosis",
+      "abbreviations": [
+        "O/C"
+      ],
+      "description": "Ingrowing toenail"
+    },
+    {
+      "id": "onychogryphosis",
+      "category": "Nails",
+      "term": "Onychogryphosis",
+      "abbreviations": [
+        "O/G"
+      ],
+      "description": "Ram's horn nail"
+    },
+    {
+      "id": "onychauxis",
+      "category": "Nails",
+      "term": "Onychauxis",
+      "abbreviations": [
+        "O/X"
+      ],
+      "description": "Thickened nail"
+    },
+    {
+      "id": "onychophosis",
+      "category": "Nails",
+      "term": "Onychophosis",
+      "abbreviations": [
+        "O/P"
+      ],
+      "description": "Callus and corn in the nail sulci"
+    },
+    {
+      "id": "onychomycosis",
+      "category": "Nails",
+      "term": "Onychomycosis",
+      "abbreviations": [
+        "O/M"
+      ],
+      "description": "Fungal infection of the nail"
+    },
+    {
+      "id": "involution-involuted-nail",
+      "category": "Nails",
+      "term": "Involution / involuted nail",
+      "abbreviations": [
+        "INV"
+      ],
+      "description": "Pronounced transverse curvature"
+    },
+    {
+      "id": "partial-nail-resection",
+      "category": "Nails",
+      "term": "Partial nail resection",
+      "abbreviations": [
+        "PNR"
+      ],
+      "description": "When part of the nail is cut back down the sulcus during regular treatment"
+    },
+    {
+      "id": "partial-nail-avulsion",
+      "category": "Nails",
+      "term": "Partial nail avulsion",
+      "abbreviations": [
+        "PNA"
+      ],
+      "description": "When part of the nail is removed during nail surgery"
+    },
+    {
+      "id": "total-nail-avulsion",
+      "category": "Nails",
+      "term": "Total nail avulsion",
+      "abbreviations": [
+        "TNA"
+      ],
+      "description": "Surgical removal of the entire nail"
+    },
+    {
+      "id": "subungual",
+      "category": "Nails",
+      "term": "Subungual",
+      "abbreviations": [
+        "Subung"
+      ],
+      "description": "Beneath the nail"
+    },
+    {
+      "id": "verruca-pedis",
+      "category": "Skin & corns",
+      "term": "Verruca pedis",
+      "abbreviations": [
+        "VP"
+      ],
+      "description": "Infection of the skin by HPV"
+    },
+    {
+      "id": "tinea-pedis",
+      "category": "Skin & corns",
+      "term": "Tinea pedis",
+      "abbreviations": [
+        "TP"
+      ],
+      "description": "Fungal infection of the foot"
+    },
+    {
+      "id": "human-papilloma-virus",
+      "category": "Skin & corns",
+      "term": "Human papilloma virus",
+      "abbreviations": [
+        "HPV"
+      ],
+      "description": "Causative organism (virus) of VP"
+    },
+    {
+      "id": "heloma-durum",
+      "category": "Skin & corns",
+      "term": "Heloma durum",
+      "abbreviations": [
+        "HD"
+      ],
+      "description": "Hard corn"
+    },
+    {
+      "id": "heloma-molle",
+      "category": "Skin & corns",
+      "term": "Heloma molle",
+      "abbreviations": [
+        "HM"
+      ],
+      "description": "Soft corn, typically located in ID spaces"
+    },
+    {
+      "id": "heloma-milliare",
+      "category": "Skin & corns",
+      "term": "Heloma milliare",
+      "abbreviations": [
+        "Hmill"
+      ],
+      "description": "Seed corn"
+    },
+    {
+      "id": "heloma-vasculare",
+      "category": "Skin & corns",
+      "term": "Heloma vasculare",
+      "abbreviations": [
+        "H Vasc"
+      ],
+      "description": "Corn with vascular involvement"
+    },
+    {
+      "id": "heloma-neurovasculare",
+      "category": "Skin & corns",
+      "term": "Heloma neurovasculare",
+      "abbreviations": [
+        "HNV"
+      ],
+      "description": "Corn with nerve and vascular involvement"
+    },
+    {
+      "id": "callus",
+      "category": "Skin & corns",
+      "term": "Callus",
+      "abbreviations": [
+        "Cal"
+      ],
+      "description": "Hard skin"
+    },
+    {
+      "id": "haemorrhage",
+      "category": "Skin & corns",
+      "term": "Haemorrhage",
+      "abbreviations": [
+        "Ⓗ",
+        "(H)"
+      ],
+      "description": "Small tissue bleed"
+    },
+    {
+      "id": "semi-compressed-felt",
+      "category": "Padding & dressings",
+      "term": "Semi-compressed felt",
+      "abbreviations": [
+        "SCF"
+      ],
+      "description": "White, 5 and 7mm thickness"
+    },
+    {
+      "id": "fleecy-web",
+      "category": "Padding & dressings",
+      "term": "Fleecy web",
+      "abbreviations": [
+        "FW"
+      ],
+      "description": "Pink, very little thickness"
+    },
+    {
+      "id": "tubigauze",
+      "category": "Padding & dressings",
+      "term": "Tubigauze",
+      "abbreviations": [
+        "TG"
+      ],
+      "description": "White digital dressing cover (sizes: 00 & 01 lesser digits, 12 hallux)"
+    },
+    {
+      "id": "tubifoam",
+      "category": "Padding & dressings",
+      "term": "Tubifoam",
+      "abbreviations": [
+        "TF"
+      ],
+      "description": "Pink foam covering for digits"
+    },
+    {
+      "id": "nail-cut-and-file",
+      "category": "Treatment & history",
+      "term": "Nail cut and file",
+      "abbreviations": [
+        "CNF"
+      ],
+      "description": ""
+    },
+    {
+      "id": "paring-callus",
+      "category": "Treatment & history",
+      "term": "Paring callus",
+      "abbreviations": [
+        "Par"
+      ],
+      "description": ""
+    },
+    {
+      "id": "enucleate",
+      "category": "Treatment & history",
+      "term": "Enucleate",
+      "abbreviations": [
+        "Enuc"
+      ],
+      "description": ""
+    },
+    {
+      "id": "osteoarthritis",
+      "category": "Treatment & history",
+      "term": "Osteoarthritis",
+      "abbreviations": [
+        "OA"
+      ],
+      "description": ""
+    },
+    {
+      "id": "rheumatoid-arthritis",
+      "category": "Treatment & history",
+      "term": "Rheumatoid arthritis",
+      "abbreviations": [
+        "RA"
+      ],
+      "description": ""
+    },
+    {
+      "id": "non-steroidal-anti-inflammatories",
+      "category": "Treatment & history",
+      "term": "Non-steroidal anti-inflammatories",
+      "abbreviations": [
+        "NSAIDs"
+      ],
+      "description": "See BNF for list of NSAIDs"
+    },
+    {
+      "id": "hallux-abductovalgus",
+      "category": "Treatment & history",
+      "term": "Hallux abductovalgus",
+      "abbreviations": [
+        "HAV"
+      ],
+      "description": "Typified by a medially protruding 1st MPJ"
+    },
+    {
+      "id": "intermittent-claudication",
+      "category": "Treatment & history",
+      "term": "Intermittent claudication",
+      "abbreviations": [
+        "IC"
+      ],
+      "description": "Pain in calf muscles (occasionally other muscles) on walking – arterial insufficiency"
+    },
+    {
+      "id": "range-of-motion",
+      "category": "Treatment & history",
+      "term": "Range of motion",
+      "abbreviations": [
+        "ROM"
+      ],
+      "description": "The amount of movement at a joint"
+    },
+    {
+      "id": "myocardial-infarction",
+      "category": "Treatment & history",
+      "term": "Myocardial infarction",
+      "abbreviations": [
+        "MI"
+      ],
+      "description": "Heart attack"
+    },
+    {
+      "id": "transient-ischaemic-attack",
+      "category": "Treatment & history",
+      "term": "Transient ischaemic attack",
+      "abbreviations": [
+        "TIA"
+      ],
+      "description": "Stroke"
+    },
+    {
+      "id": "pre-post-op",
+      "category": "Treatment & history",
+      "term": "Pre- & post-op",
+      "abbreviations": [
+        "PPOP"
+      ],
+      "description": "Disinfection of the foot at start and finish"
+    },
+    {
+      "id": "chlorhexidine-ipa",
+      "category": "Treatment & history",
+      "term": "Chlorhexidine + IPA",
+      "abbreviations": [
+        "CHA"
+      ],
+      "description": "Pre- and post-operative skin disinfectant"
+    },
+    {
+      "id": "onycholysis",
+      "category": "No abbreviation",
+      "term": "Onycholysis",
+      "abbreviations": [],
+      "description": "Separation of nail from bed at distal aspect"
+    },
+    {
+      "id": "onychoptosis",
+      "category": "No abbreviation",
+      "term": "Onychoptosis",
+      "abbreviations": [],
+      "description": "Separation of nail from bed at matrix, moving towards free edge – often Beau's lines appear"
+    },
+    {
+      "id": "onychorrhexis",
+      "category": "No abbreviation",
+      "term": "Onychorrhexis",
+      "abbreviations": [],
+      "description": "Brittle nail with longitudinal ridges or splitting"
+    },
+    {
+      "id": "hippocratic-nail",
+      "category": "No abbreviation",
+      "term": "Hippocratic nail",
+      "abbreviations": [],
+      "description": "Clubbing of the nail"
+    },
+    {
+      "id": "koilonychia",
+      "category": "No abbreviation",
+      "term": "Koilonychia",
+      "abbreviations": [],
+      "description": "Spoon-shaped nail"
+    },
+    {
+      "id": "paronychia",
+      "category": "No abbreviation",
+      "term": "Paronychia",
+      "abbreviations": [],
+      "description": "Inflammation of the tissues surrounding the nail plate"
+    },
+    {
+      "id": "onychia",
+      "category": "No abbreviation",
+      "term": "Onychia",
+      "abbreviations": [],
+      "description": "Inflammation of the matrix and nail bed"
+    },
+    {
+      "id": "subungual-heloma",
+      "category": "No abbreviation",
+      "term": "Subungual heloma",
+      "abbreviations": [],
+      "description": "Corn under the nail"
+    },
+    {
+      "id": "hallux-limitus",
+      "category": "No abbreviation",
+      "term": "Hallux limitus",
+      "abbreviations": [],
+      "description": "Reduced range of motion at 1st MPJ"
+    },
+    {
+      "id": "hallux-rigidus",
+      "category": "No abbreviation",
+      "term": "Hallux rigidus",
+      "abbreviations": [],
+      "description": "No motion at 1st MPJ"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "plain": "Both feet: nails cut and filed. Callus pared at the plantar metatarsal area of the left foot.",
+      "shorthand": "B/F CNF. Par Cal L/ PMA.",
+      "uses": [
+        "both-feet",
+        "nail-cut-and-file",
+        "paring-callus",
+        "callus",
+        "left-foot",
+        "plantar-metatarsal-area"
+      ]
+    },
+    {
+      "id": "note-2",
+      "plain": "Right foot: thickened hallux nail reduced. Hard corn enucleated at the apex of the 2nd toe.",
+      "shorthand": "R/ hallux O/X reduced. HD Enuc Â 2nd digit.",
+      "uses": [
+        "right-foot",
+        "onychauxis",
+        "heloma-durum",
+        "enucleate",
+        "apex-apices"
+      ]
+    },
+    {
+      "id": "note-3",
+      "plain": "Left foot: soft corn between the 4th and 5th toes. Tubifoam applied.",
+      "shorthand": "L/ HM 4th/5th ID. TF applied.",
+      "uses": [
+        "left-foot",
+        "heloma-molle",
+        "interdigital",
+        "tubifoam"
+      ]
+    },
+    {
+      "id": "note-4",
+      "plain": "Ingrowing toenail, right hallux, medial side. Partial nail resection down the sulcus.",
+      "shorthand": "R/ hallux O/C Med. PNR.",
+      "uses": [
+        "right-foot",
+        "onychocryptosis",
+        "medial",
+        "partial-nail-resection"
+      ]
+    },
+    {
+      "id": "note-5",
+      "plain": "Fungal nail infection on both feet. Fungal infection of the skin between the toes also noted.",
+      "shorthand": "B/F O/M. TP ID noted.",
+      "uses": [
+        "both-feet",
+        "onychomycosis",
+        "tinea-pedis",
+        "interdigital"
+      ]
+    },
+    {
+      "id": "note-6",
+      "plain": "Verruca on the plantar aspect of the right foot. Small tissue bleed after paring callus.",
+      "shorthand": "R/ VP Pl. Par Cal – Ⓗ.",
+      "uses": [
+        "right-foot",
+        "verruca-pedis",
+        "plantar",
+        "paring-callus",
+        "callus",
+        "haemorrhage"
+      ]
+    },
+    {
+      "id": "note-7",
+      "plain": "History: heart attack and rheumatoid arthritis. Reports calf pain on walking (intermittent claudication).",
+      "shorthand": "Hx: MI, RA. IC reported.",
+      "uses": [
+        "myocardial-infarction",
+        "rheumatoid-arthritis",
+        "intermittent-claudication"
+      ]
+    },
+    {
+      "id": "note-8",
+      "plain": "Osteoarthritis and hallux abductovalgus. Reduced range of motion at the 1st MPJ.",
+      "shorthand": "OA, HAV. ↓ ROM 1st MPJ.",
+      "uses": [
+        "osteoarthritis",
+        "hallux-abductovalgus",
+        "range-of-motion",
+        "metatarsophalangeal-joint"
+      ]
+    },
+    {
+      "id": "note-9",
+      "plain": "Left hallux: ram's horn nail reduced. Seed corns at the plantar calcaneal area enucleated.",
+      "shorthand": "L/ hallux O/G reduced. Hmill PCA Enuc.",
+      "uses": [
+        "left-foot",
+        "onychogryphosis",
+        "heloma-milliare",
+        "plantar-calcaneal-area",
+        "enucleate"
+      ]
+    },
+    {
+      "id": "note-10",
+      "plain": "Feet disinfected at start and finish with chlorhexidine + IPA. Semi-compressed felt pad to the plantar metatarsal area.",
+      "shorthand": "PPOP CHA. SCF pad PMA.",
+      "uses": [
+        "pre-post-op",
+        "chlorhexidine-ipa",
+        "semi-compressed-felt",
+        "plantar-metatarsal-area"
+      ]
+    },
+    {
+      "id": "note-11",
+      "plain": "Right 2nd toe: callus and corn in the nail sulci. Involuted hallux nail.",
+      "shorthand": "R/ 2nd digit O/P. Hallux INV.",
+      "uses": [
+        "right-foot",
+        "onychophosis",
+        "involution-involuted-nail"
+      ]
+    },
+    {
+      "id": "note-12",
+      "plain": "Corn with nerve and vascular involvement on the dorsum of the left 5th toe, at the PIPJ.",
+      "shorthand": "L/ 5th digit HNV Dor. PIPJ.",
+      "uses": [
+        "left-foot",
+        "heloma-neurovasculare",
+        "dorsum-or-dorsal",
+        "proximal-interphalangeal-joint"
+      ]
+    }
+  ]
+}
