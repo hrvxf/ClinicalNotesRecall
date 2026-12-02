@@ -39,4 +39,4 @@ Open the URL it prints. The page has to be served over HTTP, not opened as a fil
 
 ## Deploying
 
-Pushing to `main` deploys to GitHub Pages with `.github/workflows/pages.yml`. In the repository settings, set **Pages → Source** to **GitHub Actions**.
+GitHub Pages serves the repository root from `main` (Settings → Pages → Deploy from a branch → `main` / root). Pushing to `main` publishes it, so there's no build step. `.nojekyll` makes sure the files are served as they are.
